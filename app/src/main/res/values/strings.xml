@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">GRK</string>
+    <string name="app_full_name">Geometrinen Resonanssi Kone</string>
+    <string name="disclaimer">GRK output is exploratory. It is not independently validated scientific evidence and must not be represented as such.</string>
+</resources>
